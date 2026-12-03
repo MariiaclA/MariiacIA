@@ -38,9 +38,30 @@ Projeto integrador desenvolvido utilizando práticas da metodologia Scrum.
 - Banco de Dados
 - Análise de Dados
 - Desenvolvimento de soluções tecnológicas
+  
 
 #  Atualmente
 
 Estou em constante aprendizado, buscando aprimorar meus conhecimentos, participar de projetos e ampliar minha visão sobre as diferentes possibilidades da área de tecnologia.
 
 Obrigada por visitar meu perfil!
+
+---
+
+## 💻 Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,spring,html,css,git,github,postgres,mysql" />
+</p>
+
+## 📊 Estatísticas do GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MariiaclA&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MariiaclA&layout=compact&theme=tokyonight)
+
+## 📫 Contato
+
+<a href="https://www.linkedin.com/in/maria-clara-pereira-silva-8a9994276/">
+  <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" />
+</a>
